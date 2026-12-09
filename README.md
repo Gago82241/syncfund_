@@ -306,6 +306,7 @@ Documentación del rediseño:
 - [Crítica de diseño](docs/diseno/critica.md): diagnóstico inicial, crítica de cada rama y crítica final.
 - [Capturas del antes](docs/diseno/capturas-antes/) y [capturas del después](docs/diseno/capturas-despues/), en escritorio y en iPhone 16.
 - [Sistema de diseño](DESIGN.md): colores, tipografía, componentes, estructura y movimiento.
+- [Historias de usuario](docs/requisitos/historias-de-usuario.md): las historias implementadas, con sus criterios de aceptación.
 
 ## Diagramas de diseño (UML)
 
